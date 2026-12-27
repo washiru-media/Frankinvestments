@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101820">
+  <title>Admin Portal | FRANK INVESTMENTS</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script defer src="admin.js"></script>
+</head>
+<body class="admin-body">
+  <header class="admin-header"><a class="brand" href="index.html"><span class="brand-mark">FI</span><span class="brand-copy"><strong>FRANK <em>INVESTMENTS</em></strong><small>ADMINISTRATION PORTAL</small></span></a><div class="admin-header-right"><span class="secure-label"><i></i> SECURE ADMIN AREA</span><button class="button button-small button-outline hidden" id="adminSignOut">Sign out</button></div></header>
+  <main class="admin-main section-wrap">
+    <section class="admin-login-card" id="adminLoginCard"><div class="modal-kicker">AUTHORISED PERSONNEL ONLY</div><h1>Admin <span>sign in.</span></h1><p>Sign in using an account that has been granted the administrator role in Supabase.</p><form id="adminLoginForm"><label>Email address<input type="email" id="adminEmail" required autocomplete="username" placeholder="admin@example.com"></label><label>Password<input type="password" id="adminPassword" required autocomplete="current-password" placeholder="Your password"></label><button class="button button-gold button-full" type="submit" id="adminLoginSubmit">Access dashboard ↗</button><p class="form-message" id="adminLoginMessage" role="status"></p></form><a class="back-link" href="index.html">← Back to public website</a></section>
+    <section class="admin-dashboard hidden" id="adminDashboard">
+      <div class="admin-title-row"><div><div class="eyebrow"><span class="eyebrow-line"></span> OPERATIONS OVERVIEW</div><h1>Application <span>dashboard.</span></h1><p>Review incoming requests and record assessment outcomes.</p></div><button class="button button-outline" id="refreshApplications">↻ Refresh</button></div>
+      <div class="stats-grid"><article class="stat-card"><small>TOTAL APPLICATIONS</small><strong id="statTotal">—</strong></article><article class="stat-card"><small>SUBMITTED</small><strong id="statSubmitted">—</strong></article><article class="stat-card"><small>UNDER REVIEW</small><strong id="statReview">—</strong></article><article class="stat-card"><small>APPROVED</small><strong id="statApproved">—</strong></article></div>
+      <div class="admin-workspace"><section class="applications-panel"><div class="panel-heading"><div><h2>Applications</h2><p>Choose a record to inspect and update.</p></div><select id="statusFilter" aria-label="Filter applications"><option value="all">All statuses</option><option>Submitted</option><option>Under Review</option><option>Verification</option><option>Approved</option><option>Declined</option><option>Disbursed</option></select></div><div id="adminApplicationList" class="admin-application-list"><p class="muted">Loading…</p></div></section>
+        <section class="review-panel" id="reviewPanel"><div class="empty-review"><span>◎</span><h2>Select an application</h2><p>Customer and item details will appear here.</p></div></section></div>
+      <p class="admin-footnote">Customer information and item photos are confidential. Only access records for legitimate business purposes.</p>
+    </section>
+  </main>
+  <div class="toast" id="adminToast" role="status"></div>
+</body>
+</html>
