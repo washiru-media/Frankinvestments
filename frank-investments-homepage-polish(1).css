@@ -1,0 +1,171 @@
+/* FRANK INVESTMENTS — HOMEPAGE PREMIUM POLISH
+   Presentation-only layer. Load after frank-investments-royal-light.css.
+   Keeps existing HTML structure, forms, IDs and application logic unchanged. */
+
+html { scroll-behavior: smooth; }
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 78% 42%, rgba(185,197,210,.24), transparent 36%),
+    linear-gradient(180deg, #FFFFFF 0%, #F7F9FC 100%);
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 520px;
+  height: 520px;
+  right: -190px;
+  top: -210px;
+  border: 1px solid rgba(37,77,124,.08);
+  border-radius: 50%;
+  box-shadow: 0 0 0 42px rgba(37,77,124,.025), 0 0 0 84px rgba(37,77,124,.018);
+  pointer-events: none;
+}
+.hero-copy { position: relative; z-index: 2; }
+.hero .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 13px;
+  border: 1px solid #E1E8F0;
+  border-radius: 999px;
+  background: rgba(255,255,255,.82);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+.hero h1 {
+  max-width: 650px;
+  color: #142B50;
+  font-size: clamp(54px, 6.2vw, 82px);
+  line-height: .99;
+  letter-spacing: -.078em;
+  margin-top: 27px;
+  margin-bottom: 24px;
+}
+.hero h1 span {
+  display: inline-block;
+  background: linear-gradient(105deg, #254D7C 5%, #6C86A5 58%, #254D7C 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero-lead {
+  max-width: 500px;
+  font-size: 15px;
+  line-height: 1.9;
+}
+.hero-actions { align-items: center; }
+.hero-actions .button {
+  min-height: 56px;
+  padding-inline: 25px;
+  box-shadow: 0 12px 26px rgba(20,43,80,.17);
+}
+.hero-actions .button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 17px 32px rgba(20,43,80,.22);
+}
+.hero-proof {
+  padding-top: 18px;
+  border-top: 1px solid #E1E7EF;
+  max-width: 360px;
+}
+.hero-art {
+  position: relative;
+  isolation: isolate;
+}
+.hero-art::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 8% 2% 4% 4%;
+  border-radius: 48% 52% 43% 57%;
+  background: linear-gradient(145deg, rgba(225,233,242,.8), rgba(243,246,250,.12));
+  filter: blur(1px);
+}
+.hero-glow { opacity: .9; }
+.hero-panel {
+  border: 1px solid rgba(255,255,255,.26);
+  outline: 1px solid rgba(185,197,210,.5);
+  outline-offset: 9px;
+  transform: perspective(1000px) rotateY(-5deg) rotateX(2deg);
+  transition: transform .6s cubic-bezier(.2,.7,.2,1), box-shadow .6s ease;
+}
+.hero-art:hover .hero-panel {
+  transform: perspective(1000px) rotateY(-1deg) rotateX(0) translateY(-5px);
+  box-shadow: 0 42px 82px rgba(20,43,80,.3);
+}
+.panel-symbol {
+  text-shadow: 0 12px 35px rgba(255,255,255,.12);
+}
+.floating-note {
+  border: 1px solid rgba(220,227,236,.9);
+  box-shadow: 0 18px 42px rgba(20,43,80,.12);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  animation: fiNoteFloat 6s ease-in-out infinite;
+}
+.note-bottom { animation-delay: -2.7s; }
+.hero-index {
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+.hero-footer {
+  color: #728198;
+  border-top: 1px solid #E1E7EF;
+}
+.trust-strip {
+  border-top: 1px solid #E1E7EF;
+  border-bottom: 1px solid #E1E7EF;
+}
+.trust-strip > div {
+  transition: transform .25s ease;
+}
+.trust-strip > div:hover { transform: translateY(-3px); }
+@keyframes fiNoteFloat {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@media (max-width: 900px) {
+  .hero h1 { font-size: clamp(49px, 7vw, 68px); }
+}
+@media (max-width: 700px) {
+  html { scroll-behavior: auto; }
+  .hero {
+    background:
+      radial-gradient(ellipse at 88% 48%, rgba(185,197,210,.24), transparent 48%),
+      linear-gradient(180deg, #FFFFFF 0%, #F7F9FC 100%);
+  }
+  .hero::before {
+    width: 300px;
+    height: 300px;
+    right: -190px;
+    top: 240px;
+  }
+  .hero .eyebrow {
+    font-size: 7px;
+    letter-spacing: .11em;
+    padding: 8px 10px;
+  }
+  .hero h1 {
+    font-size: clamp(46px, 12.5vw, 60px);
+    line-height: 1.02;
+    margin-top: 22px;
+  }
+  .hero-lead { font-size: 13px; }
+  .hero-actions .button { min-height: 53px; }
+  .hero-art { margin-top: 28px; }
+  .hero-panel { transform: none; outline-offset: 5px; }
+  .hero-art:hover .hero-panel { transform: none; }
+  .floating-note { animation-duration: 7s; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .floating-note { animation: none !important; }
+  .hero-panel, .trust-strip > div { transition: none !important; }
+  .hero-art:hover .hero-panel { transform: none; }
+}
