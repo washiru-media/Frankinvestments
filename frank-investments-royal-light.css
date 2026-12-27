@@ -1,0 +1,164 @@
+/* FRANK INVESTMENTS — ROYAL BLUE & PLATINUM LIGHT THEME
+   Presentation-only overrides. Load AFTER styles.css and frank-investments-ui-refresh.css.
+   Does not change application logic, Supabase configuration, or form behaviour. */
+
+:root{
+  --ink:#142B50;
+  --ink2:#1B385F;
+  --ink3:#254D7C;
+  --gold:#254D7C;
+  --gold2:#3C6594;
+  --cream:#F3F6FA;
+  --paper:#F7F9FC;
+  --muted:#68788C;
+  --line:#DCE3EC;
+  --white:#FFFFFF;
+  --green:#21845B;
+  --red:#BD4650;
+  --shadow:0 22px 60px rgba(20,43,80,.09);
+  --font:'DM Sans',sans-serif;
+  --display:'Manrope',sans-serif;
+}
+
+body{background:var(--paper);color:#263445}
+::selection{background:#B9C5D255;color:var(--ink)}
+:focus-visible{outline:3px solid #6C8DB5;outline-offset:3px}
+
+/* Brand and navigation */
+.announcement{background:#142B50;color:#E8EEF5}
+.announcement-dot,.secure-label i{background:#B9C5D2;box-shadow:0 0 0 4px #B9C5D233}
+.announcement-divider{color:#B9C5D2}
+.site-header,.admin-header{background:rgba(255,255,255,.97);border-bottom:1px solid #E1E7EF}
+.brand-mark{background:#142B50;color:#FFFFFF;border-color:#B9C5D2;box-shadow:0 7px 18px #142B5020}
+.brand-mark:after{border-color:#B9C5D288}
+.brand-copy strong{color:#142B50}
+.brand-copy em{color:#254D7C}
+.brand-copy small{color:#75859A}
+.main-nav>a{color:#52647A}
+.main-nav>a:hover,.nav-contact span{color:#254D7C}
+.button{border-radius:9px}
+.button-gold{background:#254D7C;color:#FFFFFF;box-shadow:0 8px 20px #254D7C25}
+.button-gold:hover{background:#1B3B66;box-shadow:0 12px 25px #142B5030}
+.button-outline{background:#FFFFFF;border-color:#CBD5E1;color:#142B50}
+.button-outline:hover{background:#F3F6FA;border-color:#9EADC0}
+.button-dark{background:#142B50;color:#FFFFFF}
+.button-dark:hover{background:#1D3B64}
+
+/* Public homepage hero */
+.hero h1 span,.section-heading h2 span,.about-copy h2 span,
+.admin-title-row h1 span,.admin-login-card h1 span,.modal h2 span{color:#254D7C}
+.eyebrow{color:#536D8D}
+.eyebrow-line{background:#8FA4BC}
+.hero-lead{color:#627287}
+.hero-glow{background:radial-gradient(circle,#DCE6F1 0,#EEF3F8 50%,transparent 72%)}
+.hero-orbit{border-color:#9EADC044}
+.hero-panel{background:linear-gradient(145deg,#254D7C,#142B50 75%);box-shadow:0 35px 70px #142B5035}
+.hero-panel:before{border-color:#B9C5D277}
+.panel-top{color:#DCE5EF}
+.panel-status{color:#D2DFEA}
+.panel-symbol{color:#FFFFFF}
+.panel-bottom small,.panel-arrow{color:#B9C5D2}
+.panel-status i{background:#78B99A}
+.floating-note{color:#263445}
+.note-icon{background:#EAF0F6;color:#254D7C}
+.note-gold{background:#142B50;color:#FFFFFF}
+.hero-index span{color:#254D7C}
+.hero-proof .proof-avatars i:nth-child(3){background:#142B50;color:#FFFFFF}
+
+/* Light trust strip and content sections */
+.trust-strip{background:#EAF0F6}
+.strip-icon{background:#FFFFFF;border-color:#C9D4E1;color:#254D7C}
+.trust-strip strong{color:#263445}
+.trust-strip small{color:#718096}
+.section-heading>p,.about-copy p{color:#65758A}
+.step-card{background:#FFFFFF;border-color:#DCE3EC!important}
+.step-card:hover{background:#F8FAFD;border-color:#9FB2C9!important}
+.step-number,.step-icon{color:#254D7C}
+.step-icon{background:#EDF2F7}
+.step-rule{background:#254D7C}
+
+/* Eligible items: replace dark section with a bright platinum surface */
+.items-section{background:linear-gradient(135deg,#EEF3F8,#E5ECF4);color:#263445}
+.items-section:after{color:#142B5008}
+.light-heading .eyebrow{color:#536D8D}
+.light-heading h2{color:#142B50}
+.light-heading>p{color:#617187}
+.item-tile{background:#FFFFFF;border:1px solid #D8E1EB;box-shadow:0 10px 28px rgba(20,43,80,.045)}
+.item-tile:hover{background:#FFFFFF;border-color:#8EA5C0;box-shadow:0 20px 38px rgba(20,43,80,.10)}
+.tile-no{color:#6C83A0}
+.tile-art{color:#254D7C;text-shadow:none}
+.item-tile h3{color:#142B50}
+.item-tile p,.items-disclaimer{color:#68788C}
+
+/* About and call-to-action */
+.about-visual{background:radial-gradient(circle at 50% 42%,#FFFFFF,#DCE5EF 75%);box-shadow:0 24px 55px rgba(20,43,80,.08)}
+.about-visual:before,.about-visual:after{border-color:#8FA4BC66}
+.about-stamp{background:#142B50;color:#FFFFFF;border-color:#B9C5D2}
+.about-stamp:before{border-color:#B9C5D277}
+.about-caption{color:#53677F}
+.about-caption span{color:#254D7C}
+.text-link{border-color:#B9C5D2;color:#254D7C}
+.text-link span{color:#254D7C}
+.cta-section{background:linear-gradient(115deg,#254D7C,#142B50)}
+.cta-inner .eyebrow{color:#DCE5EF}
+.cta-inner .eyebrow-line{background:#B9C5D2}
+.cta-inner h2{color:#FFFFFF}
+.cta-inner h2 span{color:#DCE5EF}
+.cta-inner .button-dark{background:#FFFFFF;color:#142B50}
+.cta-inner .button-dark:hover{background:#EAF0F6}
+
+/* Footer */
+.site-footer{background:#101F35;color:#FFFFFF}
+.footer-contact>span,.footer-links>span{color:#B9C5D2}
+.footer-contact a,.footer-links a{color:#D0DAE6}
+.footer-contact a:hover,.footer-links a:hover{color:#FFFFFF}
+.footer-bottom{border-color:#FFFFFF20;color:#AAB9CA}
+.footer-brand .brand-mark{background:transparent;border-color:#B9C5D2;color:#FFFFFF}
+.footer-brand .brand-copy strong{color:#FFFFFF}
+
+/* Authentication, application form and other customer panels */
+.modal-backdrop{background:rgba(12,27,48,.68)}
+.modal{background:#FFFFFF;color:#263445;border:1px solid #E1E7EF}
+.modal-kicker{color:#536D8D}
+.modal h2{color:#142B50}
+.modal-intro,.form-message{color:#68788C}
+.auth-tabs button.active{color:#254D7C;border-color:#254D7C}
+input,select,textarea{background:#FFFFFF;border-color:#CBD5E1;color:#263445}
+input:focus,select:focus,textarea:focus{border-color:#52749B;box-shadow:0 0 0 4px #254D7C18}
+input::placeholder,textarea::placeholder{color:#91A0B1}
+.upload-box{background:#F3F6FA;border-color:#A9B9CC;color:#254D7C}
+.upload-box:hover{background:#EAF0F6;border-color:#6F89A8}
+.status-pill{border-radius:999px}
+.toast{background:#142B50;color:#FFFFFF}
+
+/* Admin portal */
+.admin-body{background:linear-gradient(135deg,#F7F9FC,#EDF2F7);color:#263445}
+.admin-header{background:#FFFFFF}
+.admin-login-card,.stat-card,.applications-panel,.review-panel{
+  background:#FFFFFF;border-color:#DCE3EC;box-shadow:0 18px 48px rgba(20,43,80,.065)
+}
+.admin-login-card h1,.admin-title-row h1{color:#142B50}
+.admin-login-card p,.admin-title-row p,.panel-heading p,.admin-footnote{color:#68788C}
+.secure-label{color:#536D8D}
+.stats-grid .stat-card{border-top:3px solid #B9C5D2}
+.stat-card small{color:#6D7D91}
+.stat-card strong{color:#142B50}
+.panel-heading{background:#F7F9FC;border-bottom:1px solid #E1E7EF}
+.panel-heading h2,.review-panel h2{color:#142B50}
+.admin-app-row:hover,.admin-app-row.selected{background:#EDF2F7}
+.admin-app-row{border-color:#E5EAF0}
+.app-avatar{background:#EAF0F6;color:#254D7C}
+.review-panel{color:#263445}
+.detail-grid{background:#F3F6FA;border:1px solid #E1E7EF}
+.empty-review span{color:#254D7C}
+.admin-footnote{border-top:1px solid #DCE3EC}
+
+/* Keep motion polished and respect accessibility preferences */
+.button,.step-card,.item-tile,.stat-card,.admin-app-row,.floating-note{transition-duration:.25s}
+@media(max-width:700px){
+  .main-nav{background:#FFFFFF;box-shadow:0 18px 35px rgba(20,43,80,.10)}
+  .cta-inner{color:#FFFFFF}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
